@@ -1,0 +1,5 @@
+target/
+*.log
+artifact/data/
+artifact/tables/
+artifact/figs/
